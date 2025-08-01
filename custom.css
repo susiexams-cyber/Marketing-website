@@ -1,0 +1,149 @@
+/* Custom animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* Custom utility classes */
+.animate-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.animate-slide-up {
+    animation: slideUp 0.5s ease-in-out;
+}
+
+/* Custom hover effects */
+.hover-scale {
+    transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+/* Custom shadows */
+.shadow-custom {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom gradients */
+.gradient-primary {
+    background: linear-gradient(135deg, #FF0000 0%, #FF6B6B 100%);
+}
+
+.gradient-secondary {
+    background: linear-gradient(135deg, #FFD700 0%, #FFF3B0 100%);
+}
+
+/* Custom button styles */
+.btn-primary {
+    @apply bg-primary text-white px-6 py-2 rounded-full hover:bg-red-600 transition duration-300;
+}
+
+.btn-secondary {
+    @apply bg-secondary text-white px-6 py-2 rounded-full hover:bg-yellow-500 transition duration-300;
+}
+
+/* Custom card styles */
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Custom form styles */
+.form-input-custom {
+    @apply w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition duration-300;
+}
+
+.form-label-custom {
+    @apply block text-gray-700 mb-2 font-medium;
+}
+
+/* Custom navigation styles */
+.nav-link-custom {
+    @apply text-gray-700 hover:text-primary transition duration-300;
+}
+
+.nav-link-active {
+    @apply text-primary font-semibold;
+}
+
+/* Custom portfolio styles */
+.portfolio-overlay {
+    @apply absolute inset-0 bg-black bg-opacity-75 flex items-center justify-center opacity-0 transition duration-300;
+}
+
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+}
+
+/* Custom testimonial styles */
+.testimonial-card {
+    @apply bg-white rounded-lg shadow-lg p-6 transition duration-300;
+}
+
+.testimonial-card:hover {
+    @apply shadow-xl;
+}
+
+/* Custom team member styles */
+.team-member-card {
+    @apply text-center transition duration-300;
+}
+
+.team-member-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Custom mobile menu styles */
+.mobile-menu {
+    @apply fixed top-16 left-0 w-full bg-white shadow-lg transform transition-transform duration-300;
+}
+
+.mobile-menu.hidden {
+    transform: translateY(-100%);
+}
+
+/* Custom scroll to top button */
+.scroll-to-top {
+    @apply fixed bottom-8 right-8 bg-primary text-white p-3 rounded-full opacity-0 transition duration-300;
+}
+
+.scroll-to-top.visible {
+    opacity: 1;
+}
+
+/* Custom loading spinner */
+.spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    border-left-color: #FF0000;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .btn-primary, .btn-secondary {
+        @apply px-4 py-2 text-sm;
+    }
+
+    .card-hover:hover {
+        transform: none;
+    }
+}
