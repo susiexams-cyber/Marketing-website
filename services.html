@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Digital Marketing Agency</title>
+    <meta name="description" content="Explore our comprehensive digital marketing services including SEO, PPC, social media marketing, and web development.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF0000',
+                        secondary: '#FFD700',
+                        accent: '#0000FF'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="/" class="text-2xl font-bold text-primary">DigiMarkPro</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-primary">Home</a>
+                    <a href="services.html" class="text-primary font-semibold">Services</a>
+                    <a href="portfolio.html" class="text-gray-700 hover:text-primary">Portfolio</a>
+                    <a href="about.html" class="text-gray-700 hover:text-primary">About</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-primary">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Services Header -->
+    <section class="pt-24 pb-12 bg-gradient-to-r from-blue-50 to-red-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4" data-aos="fade-up">Our Services</h1>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                We offer comprehensive digital marketing solutions to help your business grow and succeed in the digital landscape.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Digital Marketing -->
+                <div class="bg-white rounded-lg shadow-lg p-8" data-aos="fade-up">
+                    <div class="text-primary text-4xl mb-4">📱</div>
+                    <h3 class="text-xl font-semibold mb-4">Digital Marketing</h3>
+                    <p class="text-gray-600 mb-6">Comprehensive digital marketing strategies tailored to your business goals. We help you reach your target audience effectively.</p>
+                    <button onclick="toggleDetails('digital-marketing')" class="text-primary hover:text-red-600 font-semibold">Read More</button>
+                    <div id="digital-marketing" class="hidden mt-4 text-gray-600">
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Search Engine Optimization (SEO)</li>
+                            <li>Content Marketing</li>
+                            <li>Email Marketing</li>
+                            <li>Analytics and Reporting</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Google Ads -->
+                <div class="bg-white rounded-lg shadow-lg p-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-primary text-4xl mb-4">🎯</div>
+                    <h3 class="text-xl font-semibold mb-4">Google Ads</h3>
+                    <p class="text-gray-600 mb-6">Strategic PPC campaigns that drive targeted traffic and maximize ROI. We manage your ads for optimal performance.</p>
+                    <button onclick="toggleDetails('google-ads')" class="text-primary hover:text-red-600 font-semibold">Read More</button>
+                    <div id="google-ads" class="hidden mt-4 text-gray-600">
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Search Ads</li>
+                            <li>Display Advertising</li>
+                            <li>Remarketing Campaigns</li>
+                            <li>Performance Tracking</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Social Media Marketing -->
+                <div class="bg-white rounded-lg shadow-lg p-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-primary text-4xl mb-4">💬</div>
+                    <h3 class="text-xl font-semibold mb-4">Social Media Marketing</h3>
+                    <p class="text-gray-600 mb-6">Engage your audience on social platforms. We create and manage compelling social media campaigns.</p>
+                    <button onclick="toggleDetails('social-media')" class="text-primary hover:text-red-600 font-semibold">Read More</button>
+                    <div id="social-media" class="hidden mt-4 text-gray-600">
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Content Strategy</li>
+                            <li>Community Management</li>
+                            <li>Paid Social Campaigns</li>
+                            <li>Influencer Marketing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="bg-white rounded-lg shadow-lg p-8" data-aos="fade-up">
+                    <div class="text-primary text-4xl mb-4">💻</div>
+                    <h3 class="text-xl font-semibold mb-4">Web Development</h3>
+                    <p class="text-gray-600 mb-6">Custom website development solutions that are responsive, fast, and user-friendly. We build websites that convert.</p>
+                    <button onclick="toggleDetails('web-dev')" class="text-primary hover:text-red-600 font-semibold">Read More</button>
+                    <div id="web-dev" class="hidden mt-4 text-gray-600">
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Custom Website Design</li>
+                            <li>E-commerce Solutions</li>
+                            <li>Website Maintenance</li>
+                            <li>Performance Optimization</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Mobile App Development -->
+                <div class="bg-white rounded-lg shadow-lg p-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-primary text-4xl mb-4">📱</div>
+                    <h3 class="text-xl font-semibold mb-4">Mobile App Development</h3>
+                    <p class="text-gray-600 mb-6">Native and cross-platform mobile applications that provide seamless user experience across all devices.</p>
+                    <button onclick="toggleDetails('mobile-dev')" class="text-primary hover:text-red-600 font-semibold">Read More</button>
+                    <div id="mobile-dev" class="hidden mt-4 text-gray-600">
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>iOS Development</li>
+                            <li>Android Development</li>
+                            <li>Cross-platform Solutions</li>
+                            <li>App Maintenance</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- AI Agent Solutions -->
+                <div class="bg-white rounded-lg shadow-lg p-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-primary text-4xl mb-4">🤖</div>
+                    <h3 class="text-xl font-semibold mb-4">AI Agent Solutions</h3>
+                    <p class="text-gray-600 mb-6">Cutting-edge AI solutions to automate and optimize your business processes. Leverage the power of artificial intelligence.</p>
+                    <button onclick="toggleDetails('ai-solutions')" class="text-primary hover:text-red-600 font-semibold">Read More</button>
+                    <div id="ai-solutions" class="hidden mt-4 text-gray-600">
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Chatbot Development</li>
+                            <li>Process Automation</li>
+                            <li>Data Analysis</li>
+                            <li>AI Integration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">DigiMarkPro</h3>
+                    <p class="text-gray-400">Your trusted digital marketing partner.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white">Services</a></li>
+                        <li><a href="portfolio.html" class="text-gray-400 hover:text-white">Portfolio</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white">About</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>123 Digital Street</li>
+                        <li>Marketing City, MC 12345</li>
+                        <li>Phone: (123) 456-7890</li>
+                        <li>Email: info@digimarkpro.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white">Facebook</a>
+                        <a href="#" class="text-gray-400 hover:text-white">Twitter</a>
+                        <a href="#" class="text-gray-400 hover:text-white">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+
+        function toggleDetails(id) {
+            const element = document.getElementById(id);
+            element.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
